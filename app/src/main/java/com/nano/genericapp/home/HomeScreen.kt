@@ -43,8 +43,6 @@ import androidx.compose.ui.graphics.Color
 fun HomeScreen(
     navigator: DestinationsNavigator
 ) {
-
-    println("Hello")
     Scaffold(
         topBar = {
             CenterAlignedTopAppBar(
