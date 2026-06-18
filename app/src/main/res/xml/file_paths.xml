@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Grants read/write access to files under getCacheDir() -->
+    <cache-path name="images" path="."/>
+</paths>
